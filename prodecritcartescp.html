@@ -86,6 +86,7 @@ body.recopie .controls{margin-top:.5rem}
   .builder-right{border-left:none;border-top:2px solid #eee;padding-left:0;padding-top:.5rem;flex-direction:row;width:100%}
 }
 </style>
+<script>fetch("https://boussoleebep-stats-default-rtdb.europe-west1.firebasedatabase.app/counts/mes-cartes-de-mots-cp.json").then(function(r){return r.json();}).then(function(n){return fetch("https://boussoleebep-stats-default-rtdb.europe-west1.firebasedatabase.app/counts/mes-cartes-de-mots-cp.json",{method:"PUT",headers:{"Content-Type":"application/json"},body:JSON.stringify((n||0)+1)});}).catch(function(){});</script>
 </head>
 <body>
 <div class="header">
